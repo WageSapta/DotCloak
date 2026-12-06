@@ -1,6 +1,10 @@
-# DotCloak — Secure .env File Editor
+# DotCloak — Secure .env File Editor for VS Code
 
-A VS Code extension for viewing and editing `.env` files with privacy and security as the default. Lightweight — only **40 KB** packaged.
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/wagekusuma.dotcloak?label=Marketplace&logo=visualstudiocode&color=007ACC)](https://marketplace.visualstudio.com/items?itemName=wagekusuma.dotcloak)
+[![Open VSX](https://img.shields.io/open-vsx/v/wagekusuma/dotcloak?label=Open%20VSX&logo=eclipseide&color=6C63FF)](https://open-vsx.org/extension/wagekusuma/dotcloak)
+[![License: Proprietary](https://img.shields.io/badge/license-proprietary-red)](LICENSE)
+
+A free VS Code extension for viewing and editing `.env` files with privacy and security as the default. It automatically masks secrets — API keys, database URLs, tokens, and passwords — so credentials stay hidden during screenshares, livestreams, and screen recordings. Lightweight: only **40 KB** packaged, with zero network calls and no telemetry.
 
 ![DotCloak Preview](images/screenshot.png)
 
@@ -8,7 +12,7 @@ A VS Code extension for viewing and editing `.env` files with privacy and securi
 
 `.env` files contain secrets — API keys, database URLs, tokens. Standard text editors leave them fully visible. DotCloak masks values by default so you can work without exposing credentials on screen, during screenshares, or in recordings.
 
-## What it does
+## Features
 
 - **Opens `.env` files** in a custom editor with a table layout
 - **Masks all values** (`***`) by default when locked
@@ -28,7 +32,13 @@ A VS Code extension for viewing and editing `.env` files with privacy and securi
 | **Accidental exposure during editing** | Lock mode prevents value visibility. Unlock is per-session and resets when switching files.                                                  |
 | **Vendor lock-in**                     | DotCloak is proprietary (All Rights Reserved). Your `.env` files stay standard — no custom format or metadata injected.                      |
 
-## Usage
+## Installation
+
+- **VS Code Marketplace**: search for **DotCloak** in the Extensions view (`Ctrl+Shift+X` / `Cmd+Shift+X`)
+- **Open VSX** (VSCodium, Gitpod, etc.): search **DotCloak** in the Extensions view
+- **VSIX**: download the `.vsix` from [Releases](https://github.com/WageSapta/DotCloak/releases) and run `code --install-extension dotcloak-*.vsix`
+
+## Quick start
 
 1. Open any `.env` file
 2. If using the default text editor, click the **DotCloak: Open in DotCloak Mode** CodeLens above the editor
@@ -46,6 +56,13 @@ A VS Code extension for viewing and editing `.env` files with privacy and securi
 | `DotCloak: Search`      | Filter the key table                     |
 | `DotCloak: Toggle Mode` | Switch between DotCloak and plain text   |
 | `DotCloak: Refresh`     | Reload the `.env` file from disk         |
+
+## Links
+
+- [VS Code Marketplace listing](https://marketplace.visualstudio.com/items?itemName=wagekusuma.dotcloak)
+- [Open VSX listing](https://open-vsx.org/extension/wagekusuma/dotcloak)
+- [Landing page](https://dotcloak.wagekusuma.my.id)
+- [Report a bug or request a feature](https://github.com/WageSapta/DotCloak/issues)
 
 ## Transparency
 

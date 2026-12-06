@@ -20,17 +20,29 @@
   ],
   "keywords": [
     "env",
-    "environment",
     "dotenv",
+    "dot env",
+    ".env",
+    "env file",
+    "environment",
     "environment variables",
     "secrets",
+    "credentials",
+    "api keys",
+    "tokens",
+    "passwords",
     "security",
+    "privacy",
     "masking",
     "protection",
     "streaming",
+    "screenshare",
     "recording",
-    "privacy"
+    "vscode",
+    "vscode extension",
+    "editor"
   ],
+  "pricing": "Free",
   "activationEvents": [
     "onStartupFinished"
   ],

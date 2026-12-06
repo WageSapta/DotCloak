@@ -201,7 +201,7 @@ export class DotCloakCustomEditorProvider implements vscode.CustomTextEditorProv
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DotCloak</title>
+<title>DotCloak — Secure .env Editor</title>
 <style>
   :root {
     --amber: oklch(0.78 0.14 68);
